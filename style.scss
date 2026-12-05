@@ -55,6 +55,7 @@ $structure: #5cb3b3;
 $base_secondary:#fceac9;
 $base_main: #1b1b29;
 $background: #13131b;
+$darker_highlight_main: $structure;
 
 // Font stacks
 $normal: "Nunito", sans-serif;
@@ -309,6 +310,10 @@ nav {
     font-style: italic;
   }
 
+  h1 {
+    margin-bottom: 0px;
+  }
+
   .comments {
     margin-top: 100px;
   }
@@ -544,6 +549,13 @@ span.collapsible {
   color: $base_main;
   padding: 0px 5px;
  }
+
+span.collapsible a {
+  color: $darker_highlight_main;
+  &:hover,&:active {
+        color: $highlight_secondary
+      }
+}
 
 .collaps_button_checked {
   display: none;
