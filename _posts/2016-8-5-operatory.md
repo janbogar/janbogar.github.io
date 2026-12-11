@@ -4,7 +4,7 @@ title: 'O podprsenkách, mačkách a operátoroch'
 scripts: [mathjax]
 lang: sk
 ref: operatory
-pormalink: /o-podprsenkach-mackach-a-operatoroch/
+permalink: /o-podprsenkach-mackach-a-operatoroch/
 thumbnail: "images/operatory/kat_and_bra.jpg"
 tags:
  - "physics"
